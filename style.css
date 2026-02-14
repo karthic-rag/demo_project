@@ -1,0 +1,107 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: black;
+  color: #e6e6e6;
+}
+
+h1 {
+  -webkit-text-stroke-color: #15f800;
+  -webkit-text-stroke-width: 2px;
+  text-align: center;
+  font-size: 46px;
+  border-radius: 10px;
+  background: #b13bff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  border: 1px so lid rgba(240, 224, 84, 0.3);
+}
+
+h2 {
+  color: #e6e6e6;
+  background: linear-gradient(to right, #30475e, #222831);
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  border-left: 5px solid #f05454;
+}
+
+h4 {
+  color: #f8b500;
+  background: hsl(0, 0%, 0%);
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+audio {
+  background: linear-gradient(to right, #0871db, #0c5ed8);
+  border-radius: 39px;
+  box-shadow: 7px -4px 20px rgb(0, 221, 255);
+  border: 1px solid rgba(240, 84, 84, 0.3);
+  display: block;
+  width: 100%;
+}
+
+img {
+  border-radius: 10px;
+  box-shadow: 0 5px 30px rgba(255, 187, 0, 0.4);
+  border: 2px solid rgba(240, 84, 84, 0.3);
+}
+
+video {
+  border-radius: 10px;
+  box-shadow: 0 5px 30px rgb(238, 255, 0);
+  border: 2px solid rgba(240, 84, 84, 0.3);
+}
+
+p,
+pre {
+  background: rgba(40, 40, 40, 0.7);
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  line-height: 1.6;
+  text-align: justify;
+  border-left: 3px solid #f05454;
+}
+
+pre {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #fff200, transparent);
+}
+
+mark {
+  background: linear-gradient(to right, #f8b500, #ff7b00);
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+ins {
+  color: #15f800;
+  font-weight: bold;
+}
+
+del {
+  background: linear-gradient(to right, rgb(108, 2, 2), rgb(255, 0, 0));
+  color: #000;
+}
+
+strong {
+  color: #cb00f8;
+}
+
+em {
+  color: #ff0088;
+}
+
+abbr {
+  color: #4ecdc4;
+  text-decoration: none;
+  border-bottom: 7px dotted #4ecdc4;
+}
+
+small {
+  color: #a5a5a5;
+}
